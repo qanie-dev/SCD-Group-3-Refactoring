@@ -1,9 +1,16 @@
 
+LOVE = 0
+FIFTEEN = 1
+THIRTY = 2
+FORTY = 3
+ENDGAME_THRESHOLD = 4
+
+
 def get_score(p1_score, p2_score, p1_name, p2_name):
     if p1_score == p2_score:
         return equal_score(p1_score)
 
-    elif p1_score >= 4 or p2_score >= 4:
+    elif p1_score >= ENDGAME_THRESHOLD or p2_score >= ENDGAME_THRESHOLD:
         return endgame_score(p1_score, p2_score, p1_name, p2_name)
 
     else:
@@ -11,11 +18,11 @@ def get_score(p1_score, p2_score, p1_name, p2_name):
 
 
 def equal_score(score):
-    if score == 0:
+    if score == LOVE:
         return "Love-All"
-    elif score == 1:
+    elif score == FIFTEEN:
         return "Fifteen-All"
-    elif score == 2:
+    elif score == THIRTY:
         return "Thirty-All"
     else:
         return "Deuce"
