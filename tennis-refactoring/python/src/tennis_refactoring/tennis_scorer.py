@@ -5,6 +5,7 @@ THIRTY = 2
 FORTY = 3
 ENDGAME_THRESHOLD = 4
 
+POINT_NAMES = ["Love", "Fifteen", "Thirty", "Forty"]
 
 def get_score(p1_score, p2_score, p1_name, p2_name):
     if p1_score == p2_score:
@@ -42,5 +43,4 @@ def endgame_score(p1_score, p2_score, p1_name, p2_name):
 
 
 def in_play_score(p1_score, p2_score):
-    scores = ["Love", "Fifteen", "Thirty", "Forty"]
-    return scores[p1_score] + "-" + scores[p2_score]
+    return POINT_NAMES[p1_score] + "-" + POINT_NAMES[p2_score]
