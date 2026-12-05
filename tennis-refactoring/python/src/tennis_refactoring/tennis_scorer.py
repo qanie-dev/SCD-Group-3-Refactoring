@@ -28,17 +28,17 @@ def equal_score(score):
         return "Deuce"
 
 
+
 def endgame_score(p1_score, p2_score, p1_name, p2_name):
     diff = p1_score - p2_score
 
-    if diff == 1:
-        return "Advantage " + p1_name
-    elif diff == -1:
-        return "Advantage " + p2_name
-    elif diff >= 2:
-        return "Win for " + p1_name
-    else:
-        return "Win for " + p2_name
+    if abs(diff) == 1:
+        winner = p1_name if diff > 0 else p2_name
+        return "Advantage " + winner
+
+    winner = p1_name if diff > 0 else p2_name
+    return "Win for " + winner
+
 
 
 def in_play_score(p1_score, p2_score):
