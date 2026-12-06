@@ -27,7 +27,7 @@ SCD-Group-3-Refactoring/
 ├── docs/
 │   ├── baseline-analysis.md
 │   └── design-model.md
-│
+│   └── design-model.md
 ├── tennis-refactoring/
 │   └── python/
 │       ├── src/
@@ -84,8 +84,9 @@ The characterization tests verify that the tennis scoring functionality produces
 2. Replaced magic numbers with meaningful symbolic constants.
 3. Simplified endgame scoring conditions.
 4. Introduced a named constant for tennis point names.
+5. Introduced the TennisScorer class to organize scoring behavior.
 
-All 16 characterization tests passed after the refactorings.
+All 19 characterization tests pass after the refactorings and additional test improvements.
 
 ## Git Workflow
 
@@ -109,3 +110,16 @@ Each refactoring was submitted through a Pull Request and merged into `develop`.
 ## Repository
 
 [GitHub Repository](https://github.com/qanie-dev/SCD-Group-3-Refactoring)
+
+## Changelog
+
+### Version 1.0.0
+
+- Added baseline code-smell analysis.
+- Added before and after UML design documentation.
+- Applied five refactoring techniques to improve the tennis scoring implementation.
+- Introduced the `TennisScorer` class.
+- Added and expanded characterization tests to 19 test cases.
+- Verified that all 19 tests pass.
+- Managed refactoring tasks through feature branches and Pull Requests.
+
