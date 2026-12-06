@@ -63,3 +63,14 @@ def test_player_names_are_passed_through_verbatim_into_advantage():
 
 def test_player_names_are_passed_through_verbatim_into_win():
     assert get_score(5, 3, "Serena", "Venus") == "Win for Serena"
+
+def test_win_for_player_2_when_they_lead_by_two_at_higher_scores():
+    assert get_score(4, 6, "Player1", "Player2") == "Win for Player2"
+
+
+def test_advantage_continues_when_player_1_leads_by_one_at_higher_scores():
+    assert get_score(7, 6, "Player1", "Player2") == "Advantage Player1"
+
+
+def test_advantage_changes_to_player_2_when_they_take_the_lead():
+    assert get_score(6, 7, "Player1", "Player2") == "Advantage Player2"
