@@ -25,3 +25,11 @@ The original implementation used a temporary result variable that was repeatedly
 The original implementation created a list of tennis score names inside the normal-play scoring function. Its purpose was not represented by a meaningful name.
 
 **Technique:** Introduce a Named Constant.
+
+### Smell 6. Characterization Testing Strategy
+
+Before refactoring, the original tennis scoring behavior was examined for equal scores, normal in-play scores, advantage situations, and winning situations.
+
+Characterization tests were used to capture the expected output of the scoring function. After each refactoring, the test suite was executed to verify that the external behavior remained unchanged.
+
+The final test suite contains 19 tests covering the main tennis scoring scenarios.

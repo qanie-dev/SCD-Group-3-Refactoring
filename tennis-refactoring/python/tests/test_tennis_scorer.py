@@ -74,3 +74,6 @@ def test_advantage_continues_when_player_1_leads_by_one_at_higher_scores():
 
 def test_advantage_changes_to_player_2_when_they_take_the_lead():
     assert get_score(6, 7, "Player1", "Player2") == "Advantage Player2"
+
+def test_thirty_forty_when_player_2_leads_by_one_before_endgame():
+    assert get_score(2, 3, "Player1", "Player2") == "Thirty-Forty"
